@@ -686,3 +686,68 @@ main{
  font-size: 10px;
  line-height: 1.5;
 }
+.div56 {
+ width: 95%;
+ background-color: #F4F7FC;
+ padding: 55px 30px;
+}
+.div56 h2 {
+ color: #1B3764;
+ text-align: center;
+ font-size: 42px;
+ font-weight: 400;
+}
+.div57 {
+ width: 50px;
+ height: 3px;
+ background-color: #FFCA42;
+ margin: 15px auto 30px;
+}
+.div58 {
+ display: flex;
+ justify-content: space-between;
+ gap: 15px;
+}
+.div59 {
+ width: 33.33%;
+ background-color: white;
+ margin: 0;
+}
+.div59 img {
+ width: 100%;
+ object-fit: cover;
+ display: block;
+}
+.div60 {
+ padding: 15px;
+}
+.div60 h3 {
+ color: #1B3764;
+ font-size: 24px;
+ font-weight: 400;
+ line-height: 1.4;
+ margin-bottom: 20px;
+}
+.div60 p {
+ color: #969696;
+ font-size: 19px;
+ line-height: 1.5;
+ margin-bottom: 13px;
+}
+.div61 {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ border-top: 1px solid #F0F0F0;
+ padding-top: 10px;
+}
+.div61 a {
+ color: #1B3764;
+ font-size: 19px;
+ text-decoration: none;
+ border-bottom: 1px solid #1B3764;
+}
+.div61 span {
+ color: #969696;
+ font-size: 16px;
+}
