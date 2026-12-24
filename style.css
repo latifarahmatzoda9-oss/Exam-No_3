@@ -412,3 +412,70 @@ main{
  width: 100%;
  object-fit: contain;
 }
+.div36 {
+ width: 100%;
+ margin-top: 70px;
+ margin-bottom: 70px;
+ padding: 55px 50px 75px;
+ background-color: white;
+}
+.div36 h2 {
+ color: #1B3764;
+ text-align: center;
+ font-size: 42px;
+ font-weight: 400;
+}
+.div37 {
+ width: 50px;
+ height: 3px;
+ background-color: #FFCA42;
+ margin: 15px auto 35px;
+}
+.div38 {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 50px;
+}
+.div39 {
+ width: 50%;
+ display: flex;
+ flex-wrap: wrap;
+ gap: 15px;
+}
+.div40 {
+ width: calc(50% - 8px);
+ background-color: #F4F7FC;
+ padding: 20px;
+}
+.div40 span {
+ width: 50px;
+ height: 50px;
+ background-color: #FFCA42;
+ border-radius: 50%;
+ color: #1B3764;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-size: 23px;
+ margin-bottom: 15px;
+ margin-top: 15px;
+ margin-left: 0;
+}
+.div40 p {
+ color: #1B3764;
+ font-size: 24px;
+ line-height: 1.5;
+}
+.div41 {
+ width: 45%;
+ position: relative;
+ margin: 0;
+}
+.div41 img {
+ width: 100%;
+ display: block;
+ position: relative;
+ z-index: 1;
+ object-fit: cover;
+}
