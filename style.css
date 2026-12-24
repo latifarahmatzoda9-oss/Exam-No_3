@@ -805,3 +805,54 @@ main{
  cursor: pointer;
  font-size: 18px;
 }
+footer {
+ background-color: #1d3b66;
+ color: white;
+ display: flex;
+ justify-content: space-around;
+ padding: 50px 30px;
+}
+
+.div63 {
+ width: 23%;
+}
+
+.div63 h3 {
+ font-size: 16px;
+ margin-bottom: 20px;
+ margin-left: 30px;
+}
+
+.div63 img {
+ width: 15px;
+ height: 15px;
+}
+
+.div63 p {
+ color: #c5cbd5;
+ font-size: 12px;
+ margin-bottom: 10px;
+}
+.div63 span{
+ color: #EFC34A;
+}
+
+.div64 {
+ display: flex;
+ gap: 7px;
+}
+
+
+.div64 i {
+ border: 1px solid #EFC34A;
+ padding: 10px;
+ font-size: 12px;
+}
+
+.div65 {
+ background-color: #1d3b66;
+ color: white;
+ text-align: center;
+ padding: 15px;
+ font-size: 11px;
+}
