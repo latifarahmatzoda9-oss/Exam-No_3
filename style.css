@@ -751,3 +751,57 @@ main{
  color: #969696;
  font-size: 16px;
 }
+.div62 {
+ width: 90%;
+ height: 350px;
+ margin: 40px auto;
+ padding: 75px 20px;
+ background-color: #ffca3f;
+ box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+ text-align: center;
+}
+.div62 h2 {
+ font-size: 42px;
+ font-weight: 400;
+ color: #333;
+ margin-bottom: 23px;
+}
+.div62 h2::after {
+ content: "";
+ display: block;
+ width: 55px;
+ height: 2px;
+ background-color: #333;
+ margin: 15px auto;
+}
+.div62 p {
+ font-size: 18px;
+ color: #555;
+ line-height: 1.6;
+ margin-bottom: 25px;
+}
+.div62 form {
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ gap: 10px;
+}
+.div62 input {
+ width: 50%;
+ max-width: 550px;
+ height: 45px;
+ padding: 0 15px;
+ border: none;
+ outline: none;
+ font-size: 18px;
+}
+.div62 button {
+ width: 25%;
+ max-width: 300px;
+ height: 45px;
+ background-color: #183c64;
+ color: white;
+ border: none;
+ cursor: pointer;
+ font-size: 18px;
+}
