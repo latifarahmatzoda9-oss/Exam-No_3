@@ -367,3 +367,48 @@ main{
  font-size: 19px;
  line-height: 1.5;
 }
+.div32 {
+ width: 100%;
+ background-color: #1B3764;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 70px ;
+}
+.div33 h2 {
+ color: white;
+ font-size: 45px;
+ font-weight: 400;
+ margin-bottom: 24px;
+}
+.div34 {
+ width: 50px;
+ height: 3px;
+ background-color: #FFCA42;
+ margin-left: 0;
+ margin-bottom: 27px;
+}
+.div33 p {
+ color: #B4C7E7;
+ font-size: 19px;
+ line-height: 1.7;
+ margin-bottom: 27px;
+}
+.div33 button {
+ width: 220px;
+ height: 65px;
+ padding: 0;
+ background-color: transparent;
+ border: 1px solid #FFCA42;
+ color: white;
+ font-size: 19px;
+}
+.div35 {
+ width: 50%;
+ display: flex;
+ justify-content: center;
+}
+.div35 img {
+ width: 100%;
+ object-fit: contain;
+}
