@@ -166,3 +166,75 @@ main{
  object-fit: cover;
  border: 6px solid #DCE1E9;
 }
+.div12{
+ width: 92%;
+ min-height: 437px;
+ margin: 75px auto;
+ padding: 10px;
+}
+.div12 h2{
+ color: #1B3764;
+ text-align: center;
+ font-size: 40px;
+ font-weight: 400;
+ margin-top: 0px;
+}
+.div13{
+ width: 50px;
+ height: 3px;
+ background-color: #FFCA42;
+ margin: 18px auto 45px;
+}
+.div14{
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 20px;
+}
+.div16{
+ min-width: 22%;
+}
+.div16 h3,
+.div19 h3{
+ color: #1B3764;
+ font-size: 32px;
+ font-weight: 400;
+ margin-bottom: 8px;
+}
+.price{
+ color: #EFC34A;
+ font-size: 21px;
+ margin-bottom: 15px;
+}
+.description{
+ color: #999999;
+ font-size: 19px;
+ line-height: 1.5;
+ margin-bottom: 10px;
+}
+.div17{
+ display: flex;
+ align-items: center;
+ gap: 12px;
+ margin-bottom: 18px;
+}
+.div17 img {
+ margin: 0;
+}
+.div17 p{
+ margin: 0;
+ color: #1B3764;
+ font-size: 24px;
+}
+.div16 button,
+.div19 button{
+ width: 200px;
+ height: 65px;
+ background-color: white;
+ border: 2px solid #FFCA42;
+ color: #1B3764;
+ font-size: 19px;
+}
+.div19{
+ min-width: 22%;
+}
