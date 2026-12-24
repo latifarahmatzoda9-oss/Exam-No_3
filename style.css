@@ -70,3 +70,99 @@ button{
  padding: 15px 30px;
  font-size: 19px;
 }
+main{ 
+ background-color: #1B3764;
+}
+.div5{
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ padding: 65px 50px 55px;
+ gap: 35px;
+}
+.div6{
+ width: 50%;
+}
+.div7{
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ margin-bottom: 8px;
+}
+.div7 span{
+ width: 30px;
+ height: 2px;
+ background-color: #FFCA42;
+ margin: 0;
+}
+.div7 p{
+ margin: 0;
+ color: white;
+ font-size: 21px;
+}
+.div6 h1{
+ color: white;
+ font-size: 64px;
+ font-weight: 400;
+ line-height: 1.15;
+ letter-spacing: 1px;
+}
+.text{
+ color: #B4C7E7;
+ font-size: 18px;
+ line-height: 1.6;
+ margin-top: 17px;
+}
+.div8{
+ display: flex;
+ align-items: center;
+ gap: 38px;
+ margin-top: 22px;
+}
+.div8 button{
+ padding: 13px 29px;
+ margin: 0;
+}
+.div8 a{
+ color: white;
+ font-size: 19px;
+ text-decoration: none;
+ border-bottom: 1px solid white;
+ padding-bottom: 4px;
+ margin: 0;
+}
+.div9{
+ display: flex;
+ align-items: center;
+ gap: 22px;
+ margin-top: 26px;
+}
+.div10{
+ display: flex;
+ flex-direction: column;
+ gap: 8px;
+}
+.div10 div{
+ display: flex;
+ align-items: center;
+ gap: 6px;
+}
+.div10 h4{
+ color: white;
+ font-size: 24px;
+ font-weight: 400;
+}
+.div10 p{
+ color: #B4C7E7;
+ font-size: 17px;
+ padding-left: 15px;
+}
+.div11{
+ display: flex;
+ justify-content: center;
+}
+.div11 img{
+ max-width: 500px;
+ object-fit: cover;
+ border: 6px solid #DCE1E9;
+}
